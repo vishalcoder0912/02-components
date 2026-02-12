@@ -1,0 +1,15 @@
+.card{
+  background-color: pink;
+  border-radius:10px;
+  margin:20px;
+}
+/* always give the class name with className ( capital N) */
+
+
+
+.nav{
+  background-color: lightblue;
+  padding:20px;
+  margin:2px;
+  
+}
